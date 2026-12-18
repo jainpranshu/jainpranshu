@@ -15,7 +15,8 @@ I enjoy working across the stack—from designing Spring Boot services and data 
 
 **Frontend**
 - TypeScript
-- Svelte / SvelteKit
+- JavaScript
+- Svelte
 - Web Components
 - StencilJS
 
