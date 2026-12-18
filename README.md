@@ -1,227 +1,208 @@
-# 👋 Hi, I'm Pranshu Jain
+# Hi, I'm Pranshu Jain 👋
 
-### Senior Software Engineer | Java & Spring Boot | Microservices | AI & Automation
+### Senior Software Engineer | Backend Engineer | Java & Spring Boot | Microservices | GenAI & Automation
 
-I'm a Software Engineer with **5 years of experience at Nagarro**, specializing in building scalable backend systems, distributed applications, and enterprise-grade software solutions.
+Senior Software Engineer with **5 years of experience** building scalable, reliable backend systems, primarily in the **BFSI and FinTech domain**. Currently working as an **Associate Staff Engineer (L4) at Nagarro**, designing and delivering services for US banking platforms.
 
-Currently working as an **Associate Staff Engineer (L4)**, I focus on designing and delivering backend services for multi-tenant BFSI platforms supporting loan origination and credit card processing for US banks.
+I enjoy solving complex engineering problems, designing distributed systems, improving application performance, and exploring how Generative AI can make software engineering more efficient.
 
-My core expertise lies in **Java, Spring Boot, Microservices, REST APIs, Distributed Systems, and System Design**. I'm also passionate about Generative AI, LLM integrations, and AI-powered workflow automation.
-
-I enjoy solving complex engineering problems, improving system reliability, taking ownership of production systems, and building solutions that make engineering teams more productive.
+- 🔭 Working on enterprise-scale banking platforms and backend services.
+- 🏗️ Experienced in monolith-to-microservices migrations and distributed systems.
+- 🤖 Building internal LLM tools and AI-powered automation workflows using Kiro.
+- 🚀 Focused on scalability, reliability, performance, and clean architecture.
+- 🌱 Continuously learning about system design, cloud technologies, and applied AI.
 
 ---
 
 ## 💼 Professional Experience
 
-### Associate Staff Engineer (L4) — Nagarro
-**January 2024 – Present | Remote**
+### Associate Staff Engineer (Senior Software Engineer) — Nagarro
+*January 2024 – Present*
 
-- Own the design and delivery of backend services on a multi-tenant BFSI platform serving multiple US banks.
-- Develop enterprise backend solutions using Java 21 and Spring Boot.
-- Build internal Generative AI/LLM tools and Kiro-powered automation workflows to reduce repetitive engineering effort.
-- Co-built a live AI showcase platform at Nagarro's company-wide hackathon.
-- Handle production incidents, perform root-cause analysis, and drive long-term reliability improvements.
-- Established JUnit testing standards and code review practices, contributing to approximately 25% fewer defects.
-- Improved CI/CD workflows using Jenkins, contributing to approximately 20% faster releases.
-- Mentor engineers through knowledge-sharing sessions, code reviews, and technical guidance.
+- Own the design and delivery of backend features and services for a multi-tenant BFSI platform supporting US banks, covering loan origination and credit card processing.
+- Develop highly available and reliable services using **Java 21 and Spring Boot**, with a focus on compliance and financial data integrity.
+- Build internal **Generative AI/LLM tools and Kiro-based automation workflows**, reducing repetitive engineering effort and accelerating feature delivery.
+- Co-built a live AI showcase platform for a company-wide Nagarro hackathon.
+- Act as a primary production incident responder, handling troubleshooting, hotfixes, root-cause analysis, and long-term corrective actions.
+- Established JUnit testing standards and code review practices across squads, contributing to approximately **25% fewer defects**.
+- Modernized Jenkins CI/CD pipelines, improving release efficiency by approximately **20%**.
+- Mentor engineers through knowledge-sharing sessions, code reviews, and engineering best practices.
 
 ### Software Engineer → Senior Software Engineer — Nagarro
-**July 2021 – January 2024**
+*July 2021 – January 2024*
 
-- Led the migration of a monolithic BFSI platform into independently deployable microservices.
-- Improved API throughput by approximately 40% through architectural improvements.
-- Helped maintain approximately 99.9% production uptime.
-- Re-architected latency-critical REST APIs using caching and database query optimization.
-- Developed production features using Java, Spring Boot, PostgreSQL, Cassandra, and Vue.js.
-- Contributed to backend architecture, API integrations, and Agile delivery.
+- Led the migration of a monolithic application toward a **microservices architecture**, improving API throughput by approximately **40%**.
+- Helped maintain approximately **99.9% production uptime** through reliable backend engineering and operational improvements.
+- Re-architected latency-critical REST APIs using caching and query optimization, reducing **P95 response time by approximately 30%**.
+- Developed backend applications using Java, Spring Boot, PostgreSQL, and Cassandra.
+- Collaborated on frontend integrations using Vue.js and JavaScript.
+- Completed the organization's full-stack bootcamp with **98%**.
 
 ---
 
-## 🛠️ Tech Stack & Tools
+## 🛠️ Technical Skills
 
-### 💻 Backend Development
+**Languages**
+ 
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 
-![Java](https://img.shields.io/badge/Java_8--21-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+**Backend & Frameworks**
+
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white)
 ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Node.js](https://img.shields.io/badge/REST_APIs-009688?style=for-the-badge)
 
-### 🏗️ Architecture & System Design
+**Architecture & Engineering**
 
-![Microservices](https://img.shields.io/badge/Microservices-2496ED?style=for-the-badge)
-![Distributed Systems](https://img.shields.io/badge/Distributed_Systems-5C2D91?style=for-the-badge)
-![REST APIs](https://img.shields.io/badge/REST_APIs-02569B?style=for-the-badge)
-![CQRS](https://img.shields.io/badge/CQRS-FF6F00?style=for-the-badge)
-![API Gateway](https://img.shields.io/badge/API_Gateway-2088FF?style=for-the-badge)
-![Resilience4j](https://img.shields.io/badge/Resilience4j-6DB33F?style=for-the-badge)
+- Microservices Architecture
+- Distributed Systems
+- Event-Driven Architecture
+- CQRS
+- API Gateway & Service Discovery
+- Resilience Patterns
+- Scalability & High Availability
+- Performance Optimization
+- JWT, Authentication & RBAC
+- System Design & Trade-off Analysis
 
-### 🗄️ Databases & Messaging
+**Databases & Messaging**
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Cassandra](https://img.shields.io/badge/Cassandra-1287B1?style=for-the-badge&logo=apachecassandra&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Apache Kafka](https://img.shields.io/badge/Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
 ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
-![Kafka](https://img.shields.io/badge/Kafka-FE0000?style=for-the-badge&logo=apachekafka&logoColor=white)
 
-### 🤖 AI, LLM & Automation
+- Cassandra
 
-![LLMs](https://img.shields.io/badge/LLM_Integrations-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Generative AI](https://img.shields.io/badge/Generative_AI-8E75B2?style=for-the-badge)
-![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-FF6F00?style=for-the-badge)
-![Kiro](https://img.shields.io/badge/Kiro_IDE-6C63FF?style=for-the-badge)
-![Automation](https://img.shields.io/badge/AI_Workflow_Automation-2088FF?style=for-the-badge)
+**Cloud, DevOps & Testing**
 
-### ☁️ Cloud, DevOps & Testing
-
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
-![JUnit](https://img.shields.io/badge/JUnit-25A162?style=for-the-badge&logo=junit5&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
-### 🎨 Frontend Development
+- JUnit, TDD, CI/CD, Docker Compose
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+**Generative AI & Automation**
+
+- LLM Integrations
+- Generative AI
+- Prompt Engineering
+- Internal AI Tooling
+- Kiro-based AI Workflow Automation
+
+**Frontend**
+
 ![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
 ![Svelte](https://img.shields.io/badge/Svelte-FF3E00?style=for-the-badge&logo=svelte&logoColor=white)
-![StencilJS](https://img.shields.io/badge/StencilJS-171717?style=for-the-badge&logo=stencil&logoColor=white)
 
 ---
 
 ## 🚀 Featured Projects
 
-### 💳 QR Wallet Payment
+### 1. Leave Management System
+**Java 21 | Spring Boot | Microservices | RabbitMQ | Eureka | JWT | Resilience4j | Docker**
 
-A Spring Boot backend application demonstrating QR-based wallet and merchant payment workflows.
+A microservices-based leave management application designed with independent services and asynchronous communication.
 
-- Java 17 + Spring Boot
-- REST API architecture
-- JPA / Hibernate persistence
-- QR code generation
-- Layered architecture (Controller, Service, Repository)
-- DTOs and exception handling
-- H2 database for local development
+- Designed a system consisting of five services: Authentication, Employee, Leave, Notification, and API Gateway.
+- Implemented service discovery using Eureka.
+- Secured APIs using JWT authentication and role-based access control.
+- Used RabbitMQ for asynchronous notification workflows.
+- Integrated Resilience4j for fault tolerance and circuit breaking.
+- Configured Docker Compose for application deployment.
 
-📂 [View Repository](https://github.com/jainpranshu/qr-wallet-payment)
+🔗 [GitHub Repository](https://github.com/jainpranshu/leave-management-system)
 
-### 🏢 Leave Management System
+### 2. QR Wallet Payment
+**Java 17 | Spring Boot | Spring Data JPA | REST APIs | H2**
 
-A production-pattern-inspired microservices application for managing employee leave workflows.
+A backend application demonstrating QR-based wallet payment functionality.
 
-- Built using Java 21 and Spring Boot.
-- Five independent services: Authentication, Employee, Leave, Notification, and API Gateway.
-- Eureka service discovery.
-- JWT-based authentication and RBAC authorization.
-- RabbitMQ for asynchronous notifications.
-- Resilience4j circuit breakers.
-- Client-side load balancing.
-- Docker Compose deployment.
-- Event-driven communication and approval workflows.
+- Developed REST APIs using Spring Boot.
+- Implemented QR code generation and payment-related workflows.
+- Followed layered architecture with DTOs, services, and repositories.
+- Implemented exception handling and persistence using Spring Data JPA.
 
-📂 [View Repository](https://github.com/jainpranshu/leave-management-system)
+🔗 [GitHub Repository](https://github.com/jainpranshu/qr-wallet-payment)
 
-### 🍳 Recipe Finder + Recipe UI Kit
+### 3. Recipe Finder & Recipe UI Kit
+**SvelteKit | TypeScript | StencilJS | Web Components**
 
-A recipe discovery and meal-planning application built using SvelteKit and a separately published reusable Web Component library.
+A recipe discovery application built with a reusable component architecture.
 
-- SvelteKit 5 + TypeScript.
-- Custom StencilJS component library.
-- Published and integrated npm package.
-- Reusable UI architecture.
-- Separation of UI components and application logic.
+- Developed a recipe finder application using SvelteKit and TypeScript.
+- Created a separate StencilJS-based Web Component library.
+- Published and consumed reusable UI components across the application.
 
 🌐 [Live Application](https://recipe-finder-kappa-plum.vercel.app)
 
-📂 [Recipe Finder](https://github.com/jainpranshu/recipe-finder) · [Recipe UI Kit](https://github.com/jainpranshu/recipe-ui-kit)
+🔗 [Recipe Finder Repository](https://github.com/jainpranshu/recipe-finder)
 
-### 🧠 System Design
+🔗 [Recipe UI Kit Repository](https://github.com/jainpranshu/recipe-ui-kit)
 
-A collection of system design concepts, architectural patterns, and engineering notes focused on designing scalable software systems.
+### 4. System Design Primer
+A collection of system design concepts and learning resources covering scalable application architecture and backend engineering.
 
-📂 [View Repository](https://github.com/jainpranshu/system-design-primer)
+🔗 [GitHub Repository](https://github.com/jainpranshu/system-design-primer)
 
 ---
 
 ## 🏆 Achievements & Recognition
 
-- Promoted from Fresher to Associate Staff Engineer (L4) within four years at Nagarro.
-- Led a monolith-to-microservices migration that improved API throughput by approximately 40%.
-- Contributed to maintaining approximately 99.9% production uptime.
-- Recognized four times on Nagarro's Cheer Board for engineering performance and cross-team collaboration.
-- Completed Nagarro's Full-Stack Bootcamp with a 98% score.
-- Co-built an AI showcase platform during Nagarro's company-wide hackathon.
+- Promoted from Software Engineer to **Associate Staff Engineer (L4)** within approximately four years at Nagarro.
+- Received **Nagarro Cheer Board recognition four times** for contributions and impact.
+- Improved API throughput by approximately **40%** through microservices migration.
+- Reduced P95 API response time by approximately **30%** through performance optimization.
+- Contributed to approximately **25% fewer defects** through improved testing and code review practices.
+- Improved release efficiency by approximately **20%** through CI/CD modernization.
+- Earned a **LeetCode Competitive Programming Badge**.
 
 ---
 
 ## 🎓 Education & Certifications
 
-**Bachelor of Technology — Computer Science & Engineering**
+**Bachelor of Technology — Computer Science & Engineering**  
+IBM Big Data Analytics Dual Degree  
+Chandigarh University | 2017 – 2021
 
-Chandigarh University | 2017–2021
-
-IBM Big Data Analytics Dual Degree
-
-**Certifications & Achievements**
+**Certifications**
 - IBM Certified Data Engineer – Big Data
 - Advanced Machine Learning & Signal Processing — Coursera
-- LeetCode Competitive Programming Badge
-
----
-
-## 🧠 Engineering Interests
-
-- Backend Engineering & Distributed Systems
-- High-Availability and Scalable Architectures
-- Microservices & Event-Driven Architecture
-- API Design & Performance Optimization
-- Database Design & Caching Strategies
-- LLM Integration & Generative AI
-- AI-Powered Developer Productivity
-- Workflow Automation using Kiro
-- System Design & Problem Solving
-- Production Reliability & Engineering Excellence
 
 ---
 
 ## 📊 GitHub Statistics
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=jainpranshu&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jainpranshu&layout=compact&theme=tokyonight&hide_border=true" height="165" />
-</p>
+These cards reflect activity on my personal GitHub account, rather than my private company repositories.
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=jainpranshu&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=jainpranshu&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Pranshu's GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jainpranshu&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
 </p>
-
----
-
-## 🌱 Currently Exploring
-
-- Advanced Java & Spring Boot
-- Distributed Systems & System Design
-- AI Agents and LLM-powered Applications
-- AI Workflow Automation
-- Cloud-Native Architectures
-- Performance Engineering
-- Building reliable and production-ready software
 
 ---
 
 ## 🤝 Let's Connect
 
-I'm always interested in connecting with engineers, discussing system design, exploring emerging technologies, and building impactful software.
+I'm always interested in discussing backend engineering, distributed systems, system design, Generative AI, and challenging engineering problems.
 
 <p align="left">
   <a href="https://github.com/jainpranshu">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-  <a href="https://www.linkedin.com/in/pranshu-jain526/">
-    <img src
+  <a href="https://www.linkedin.com/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+</p>
+
+---
+
+*“Great software is built by combining thoughtful design, engineering discipline, and continuous learning.”*
